@@ -1,0 +1,14 @@
+{
+  "name": "capcut-clip-exporter",
+  "version": "1.0.0",
+  "description": "Exports individual timeline clips from a flattened CapCut draft_content.json using FFmpeg.",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "license": "MIT"
+}
