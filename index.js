@@ -45,7 +45,9 @@ const FFMPEG_PATH = 'C:\\ffmpeg\\bin\\ffmpeg.exe';
  * Flip this to `true` if you notice `-c copy` exports starting/ending at
  * the wrong point.
  */
-const REENCODE = false;
+const REENCODE = true;
+console.log(" i made reencode to be true so if quality is fucked you can come and make it false");
+
 
 // ---------------------------------------------------------------------
 // MAIN
